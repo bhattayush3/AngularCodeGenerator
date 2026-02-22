@@ -1,0 +1,23 @@
+{
+  "colors": {
+    "primary": "#6366f1",
+    "secondary": "#ec4899",
+    "background": "#0f172a",
+    "surface": "#1e293b",
+    "text": "#f8fafc",
+    "error": "#ef4444"
+  },
+  "borderRadius": {
+    "sm": "4px",
+    "md": "8px",
+    "lg": "16px"
+  },
+  "font": {
+    "family": "Inter, sans-serif",
+    "headingWeight": "600",
+    "bodyWeight": "400"
+  },
+  "shadow": {
+    "glass": "0 8px 32px rgba(99, 102, 241, 0.2)"
+  }
+}
